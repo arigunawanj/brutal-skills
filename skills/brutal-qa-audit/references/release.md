@@ -19,7 +19,7 @@ S0 critical: confirmed core task impossible, severe data loss/integrity or safet
 | Defect triage and regression | 10 |
 | CI/QA operational readiness | 5 |
 
-Rate 0–10 with evidence (0–2 broken, 3–4 major gap, 5–6 partial, 7–8 adequate, 9–10 strong with meaningful evidence). Unknown/N/A excluded; coverage = assessed weights /100; below 50% no overall, below 80% provisional. Score=sum(rating×weight)/sum(assessed weights)×10, round once. Confirmed blocking S0 cap 40, blocking S1 cap 65; unknown core gate no-go/not tested regardless score, not fake defect. Do not combine code coverage or pass rate with this rubric.
+Rate 0–10 with evidence (0–2 broken, 3–4 major gap, 5–6 partial, 7–8 adequate, 9–10 strong with meaningful evidence). If the dimension's essential question has no material evidence, mark UNKNOWN instead of assigning full weight to a small signal. Unknown/N/A excluded; coverage = assessed weights /100; below 50% no overall, below 80% provisional. Score=sum(rating×weight)/sum(assessed weights)×10, round once. Confirmed blocking S0 cap 40, blocking S1 cap 65; unknown core gate no-go/not tested regardless score, not fake defect. Do not combine code coverage or pass rate with this rubric.
 ## Release gate
 | Gate | Evidence |
 |---|---|
@@ -32,4 +32,4 @@ Rate 0–10 with evidence (0–2 broken, 3–4 major gap, 5–6 partial, 7–8 a
 | Regression and CI | Required suites pass, flakes/skips tracked, blockers retested |
 | Ops/release | Rollback, migration/restore, monitoring and owner appropriate to stage |
 
-PASS/FAIL/UNKNOWN/N/A; mandatory gates depend on stage and target release. GO only with sufficient evidence all mandatory pass, no blocking S0/S1, risks accepted by responsible user; LIMITED GO only scoped controlled pilot with risk mitigations and owner; NO-GO confirmed blocker or unknown mandatory; NOT TESTED for no evidence (cannot approve release). Score does not override gates. Report risk exceptions (owner, expiry, mitigation), rollback and post-release monitored outcome, never deploy automatically. Regression compare same test, data, environment and oracle, label changed scope.
+PASS/FAIL/UNKNOWN/N/A; mandatory gates depend on stage and target release. GO only with sufficient evidence all mandatory pass, no blocking S0/S1, risks accepted by responsible user; LIMITED GO only scoped controlled pilot with risk mitigations and owner; For a requested release verdict, NO-GO if a mandatory gate fails or is unknown. NOT TESTED describes execution status when tests were not run; it never grants release. If no release decision was requested, report NOT TESTED without inventing a release verdict. Score does not override gates. Report risk exceptions (owner, expiry, mitigation), rollback and post-release monitored outcome, never deploy automatically. Regression compare same test, data, environment and oracle, label changed scope.

@@ -19,7 +19,7 @@ P0 Critical: confirmed severe impact, e.g. uncontrolled broad access to sensitiv
 | Monitoring, incident recovery and backup | 10 |
 | Relevant integration/AI/tool trust boundaries | 10 |
 
-Rate 0–10 with evidence; 0–2 failed fundamental controls, 3–4 major gaps, 5–6 partial, 7–8 adequate with gaps, 9–10 strong observed and tested. Unknown and N/A excluded; coverage = scored weight /100. If coverage <50%, no overall; below 80% provisional. Score = sum(rating × weight) / sum(scored weights) × 10. Confirmed P0 caps at 40; blocking P1 caps at 65; state cap. Critical unknowns block release irrespective score; never claim certification. Compare only same scope and risk profile.
+Rate 0–10 with evidence; 0–2 failed fundamental controls, 3–4 major gaps, 5–6 partial, 7–8 adequate with gaps, 9–10 strong observed and tested. If the domain's essential control question lacks material evidence, mark UNKNOWN rather than counting its entire weight from one small signal. Unknown and N/A excluded; coverage = scored weight /100. If coverage <50%, no overall; below 80% provisional. Score = sum(rating × weight) / sum(scored weights) × 10. Confirmed P0 caps at 40; blocking P1 caps at 65; state cap. Critical unknowns block release irrespective score; never claim certification. Compare only same scope and risk profile.
 
 ## Gate
 Required controls reflect product risk. PASS verified/documented sufficient for scope; FAIL observed or verified violation; UNKNOWN missing evidence; N/A genuinely not applicable. HOLD on critical required unknown/FAIL or active severe incident; remediation must be reviewed and retested. Limited pilot only with constrained safe scope, explicit controls and owner-approved risk exceptions. Report a scoped decision, not global safety.
