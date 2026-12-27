@@ -10,7 +10,7 @@ An independent collection of portable agent skills by Ari Gunawan Jatmiko. Indon
 | [Brutal Product Audit](skills/brutal-product-audit/SKILL.md) | 2.1.0 | Product strategy, domain logic, scope, business value, technology, launch readiness |
 | [Brutal Security Audit](skills/brutal-security-audit/SKILL.md) | 1.1.0 | Defensive AppSec, API/tenancy, infrastructure, supply chain, Agent/MCP security and remediation |
 | [Brutal QA Audit](skills/brutal-qa-audit/SKILL.md) | 1.1.0 | Risk-based testing, real execution, automation, domain cases, AI evals, regression and release gates |
-| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 2.0.0 | Growth strategy, GTM, client acquisition beyond ads, paid media, organic/AI search, CRO, CRM lifecycle, MCP analytics, unit economics and decision reports |
+| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 2.1.0 | Growth strategy, GTM, client acquisition beyond ads, paid media, Keyword Planner → SEO page/content mapping, organic/AI search, CRO, CRM lifecycle, MCP analytics, unit economics and decision reports |
 | [Brutal Content](skills/brutal-content/SKILL.md) | 1.1.0 | Creative direction, roast, scripts, dynamic motion/illustration, A-roll/B-roll, storyboards, copy, cognitive design and retention experiments |
 | [Brutal Code Review](skills/brutal-code-review/SKILL.md) | 1.1.0 | Diff/PR and architecture review, correctness, maintainability, AI code, performance and release risks |
 

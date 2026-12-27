@@ -21,3 +21,5 @@
    - Next week's actions: task, owner, date, deliverable, required approval, cost/time, KPI/guardrail, next review. Explicitly mark not run/unknown. Provide simple stakeholder summary then optional metric appendix.
 7. Experiment card: ID, bottleneck, hypothesis, control/comparison, target segment, change, baseline, sample/lag, primary outcome, guardrails, cap, owner, launch authorization status, start/end, decision rule, actual result (only measured), next decision.
 8. Optional budget table: channel, objective, proposed allocation, rationale, capacity/metric, max spend/loss, stop condition, reallocation decision. Sum exactly and label currency, timeframe, inclusive/exclusive costs; never spend or change accounts based on table alone.
+
+9. Keyword/SEO plan: keyword ledger with source/date/settings, demand estimates vs GSC actual, paid competition vs qualitative organic opportunity, search intent, cluster, target URL, page decision, content brief, Ads test candidate, owner, acceptance and review. Label missing data and proposed URLs; no invented volumes or ranking claims.
