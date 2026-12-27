@@ -2,17 +2,17 @@
 
 **No yes-man. No fabricated evidence. Build the right thing, prove it works, protect it.**
 
-An independent collection of portable agent skills by Ari Gunawan Jatmiko. Indonesian Gen Z by default. Each skill is standalone, uses progressive-disclosure references, and can be installed independently. Roast decisions, never people.
+An independent collection of portable agent skills by Ari Gunawan Jatmiko. Indonesian Gen Z by default: plain language, everyday analogies, explain jargon, show evidence and actionable next steps. Formal/audience-specific output adapts to context. Each skill is standalone, uses progressive-disclosure references, and can be installed independently. Roast decisions, never people.
 
 | Skill | Version | Role |
 |---|---|---|
-| [Brutal Research](skills/brutal-research/SKILL.md) | 2.0.0 | Adversarial evidence-led market, pricing, GTM, vendor/AI and literature research, validation decisions |
-| [Brutal Product Audit](skills/brutal-product-audit/SKILL.md) | 2.0.0 | Product strategy, domain logic, scope, business value, technology, launch readiness |
-| [Brutal Security Audit](skills/brutal-security-audit/SKILL.md) | 1.0.0 | Defensive AppSec, API/tenancy, infrastructure, supply chain, Agent/MCP security and remediation |
-| [Brutal QA Audit](skills/brutal-qa-audit/SKILL.md) | 1.0.0 | Risk-based testing, real execution, automation, domain cases, AI evals, regression and release gates |
-| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 1.0.0 | Channel strategy, qualified leads, ads, measurement, unit economics, retention and experiments |
-| [Brutal Content](skills/brutal-content/SKILL.md) | 1.0.0 | Creative direction, roast, scripts, storyboards, copy, cognitive design and content experiments |
-| [Brutal Code Review](skills/brutal-code-review/SKILL.md) | 1.0.0 | Diff/PR and architecture review, correctness, maintainability, AI code, performance and release risks |
+| [Brutal Research](skills/brutal-research/SKILL.md) | 2.1.0 | Adversarial evidence-led market, pricing, GTM, vendor/AI and literature research, validation decisions |
+| [Brutal Product Audit](skills/brutal-product-audit/SKILL.md) | 2.1.0 | Product strategy, domain logic, scope, business value, technology, launch readiness |
+| [Brutal Security Audit](skills/brutal-security-audit/SKILL.md) | 1.1.0 | Defensive AppSec, API/tenancy, infrastructure, supply chain, Agent/MCP security and remediation |
+| [Brutal QA Audit](skills/brutal-qa-audit/SKILL.md) | 1.1.0 | Risk-based testing, real execution, automation, domain cases, AI evals, regression and release gates |
+| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 1.1.0 | Channel strategy, qualified leads, ads, measurement, unit economics, retention and experiments |
+| [Brutal Content](skills/brutal-content/SKILL.md) | 1.1.0 | Creative direction, roast, scripts, dynamic motion/illustration, A-roll/B-roll, storyboards, copy, cognitive design and retention experiments |
+| [Brutal Code Review](skills/brutal-code-review/SKILL.md) | 1.1.0 | Diff/PR and architecture review, correctness, maintainability, AI code, performance and release risks |
 
 Design Roast remains a separate project: https://github.com/arigunawanj/design-roast — visual, UX, cognitive design, content, and motion.
 

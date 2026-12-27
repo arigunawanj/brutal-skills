@@ -12,3 +12,6 @@ Identify clichés, overused hooks, unnatural AI cadences, filler, repetitive sto
 ## Analytics
 For videos, compare retention by timestamp with actual available scene and distribution context. Dips/spikes are signals, not proven causes. Compare comparable lengths and audience sources, check hook-payoff mismatch and actual watch data; avoid universal retention thresholds. YouTube official retention guide: https://support.google.com/youtube/answer/9314415
 For carousel/article measure qualified engagement, saves, completion/scroll where available, meaningful clicks or learning checks. For sales content measure qualified next actions and downstream results; don't equate likes to conversion. Label hypotheses, test one material change when feasible, include denominator/window/sample and avoid selecting winners prematurely.
+
+## Anti-monotony and motion quality
+For audiovisual work, assess story progress, visual change with semantic purpose, audio/visual sync, tempo variation and breathing space, A/B-roll or equivalents, continuity, accessible caption, attention reset and payoff. Reject recurring static title + bullets with identical transition when a dynamic treatment is requested. Also reject hyperactive animation that makes meaning harder to grasp. Provide a specific replacement and rationale. See visual-storytelling.md. No retention forecast as fact.
