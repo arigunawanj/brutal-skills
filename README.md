@@ -1,2 +1,58 @@
-# brutal-skills
-Evidence-first agent skills for product, research, security and QA audits. Brutal about decisions, constructive about solutions.
+# Brutal Skills
+
+**No yes-man. No fabricated evidence. Build the right thing, prove it works, protect it.**
+
+An independent collection of portable agent skills by Ari Gunawan Jatmiko. Indonesian Gen Z by default. Each skill is standalone, uses progressive-disclosure references, and can be installed independently. Roast decisions, never people.
+
+| Skill | Version | Role |
+|---|---|---|
+| [Brutal Research](skills/brutal-research/SKILL.md) | Migrated from original repository | Challenge ideas and compare current evidence before building |
+| [Brutal Product Audit](skills/brutal-product-audit/SKILL.md) | 2.0.0 | Product strategy, domain logic, scope, business value, technology, launch readiness |
+| [Brutal Security Audit](skills/brutal-security-audit/SKILL.md) | 1.0.0 | Defensive AppSec, API/tenancy, infrastructure, supply chain, Agent/MCP security and remediation |
+| [Brutal QA Audit](skills/brutal-qa-audit/SKILL.md) | 1.0.0 | Risk-based testing, real execution, automation, domain cases, AI evals, regression and release gates |
+
+Design Roast remains a separate project: https://github.com/arigunawanj/design-roast — visual, UX, cognitive design, content, and motion.
+
+## Install
+
+Use the skill CLI and select the relevant skills:
+```sh
+npx skills add arigunawanj/brutal-skills
+```
+
+Or clone and install all skills into the supported agent directories:
+```sh
+git clone https://github.com/arigunawanj/brutal-skills.git
+cd brutal-skills
+sh install.sh
+```
+
+Install into current project instead of globally (run the installer from the desired project; the script can retrieve its distribution archive):
+```sh
+sh /path/to/brutal-skills/install.sh --project
+```
+
+Install one specific skill:
+```sh
+sh install.sh --skill brutal-security-audit
+sh install.sh --skill brutal-qa-audit
+```
+
+The installer copies complete skill directories to Claude Code, Codex-compatible agents, Gemini CLI, and Antigravity paths (global/project); backs up existing same-name directories rather than deleting them; does not execute an audit. For Cursor, Copilot and Windsurf, copy the selected skill directories into your project's supported instruction context and reference the SKILL.md explicitly. For ChatGPT Projects, attach each selected SKILL.md plus relevant references/templates, and request it by name. Agent versions and discovery paths vary; check current tool docs. No claim of tested compatibility with every agent.
+
+## How to use
+- Research: "Pakai brutal-research. Validasi ide SaaS CRM untuk tim sales lokal."
+- Product: "Pakai brutal-product-audit. Audit MVP POS, logika bisnis, core flow dan readiness."
+- Security: "Pakai brutal-security-audit. Review source dan konfigurasi project milik saya secara read-only; beri prioritas kontrol dan retest plan."
+- QA: "Pakai brutal-qa-audit. Buat scenario, test case, dan risk matrix untuk checkout; jalankan hanya di staging yang diizinkan dengan data sintetis."
+
+Recommended workflow: Research -> Product Audit -> Design Roast (separate) -> implementation -> Security + QA Audit -> fix/retest -> release decision. Skills can be used individually. No invented tests, metrics, market demand or security claims. No unauthorized testing or real side effects. Scoring is heuristic, not certification.
+
+## Migration
+
+Product Audit v2 contents copied from the original feature branch `feat/brutal-product-audit-v2` (commit e5a45e3301e81a2cfd4d00d4658f76d0f2d5a1fa), not merged there by this migration. Brutal Research's standalone SKILL.md copied from its original main branch. Original repositories and installation links are preserved; this is a new consolidated distribution, not a deletion or history rewrite. 
+- https://github.com/arigunawanj/brutal-product-audit
+- https://github.com/arigunawanj/brutal-research
+
+## License
+MIT
