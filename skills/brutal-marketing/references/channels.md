@@ -7,3 +7,9 @@ Outbound: lawful permission and channel policy, narrow audience, relevant person
 Retention/CRM: segment lifecycle, activation risk and repeat intervals; address adoption issues before discounting, win-back offers with holdouts and unsubscribes; consider support cost, churn and cohort economics.
 Marketplace: net order status, fees, margins, listing relevance, stock, cancellations, budget pacing, seller-funded deals, repeat buyers. Don't interpret gross GMV as realized revenue.
 For each channel: why audience is reachable, cost and time to learning, capabilities, minimum viable test, success/failure, risk, owner. Choose 1–3 plausible focus channels before expanding. Avoid mandatory channel lists.
+
+## Route to detailed playbooks
+- Market/positioning and offer: gtm.md; finding clients and partnerships: acquisition.md.
+- Paid Google/Meta: paid-media.md; SEO, communities, content and AI discovery: organic-ai-search.md.
+- Conversion flow, lead quality, handoff, onboarding/retention: lifecycle.md; measurement and read-only MCP: measurement.md and data-ops.md.
+Choose according to buyer and bottleneck. An organic plan should still have target/CTA/measurement, and an ad plan should still have product/landing/sales readiness. No blanket “all channels” plan or mandatory paid campaign.

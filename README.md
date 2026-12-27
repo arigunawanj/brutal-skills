@@ -10,7 +10,7 @@ An independent collection of portable agent skills by Ari Gunawan Jatmiko. Indon
 | [Brutal Product Audit](skills/brutal-product-audit/SKILL.md) | 2.1.0 | Product strategy, domain logic, scope, business value, technology, launch readiness |
 | [Brutal Security Audit](skills/brutal-security-audit/SKILL.md) | 1.1.0 | Defensive AppSec, API/tenancy, infrastructure, supply chain, Agent/MCP security and remediation |
 | [Brutal QA Audit](skills/brutal-qa-audit/SKILL.md) | 1.1.0 | Risk-based testing, real execution, automation, domain cases, AI evals, regression and release gates |
-| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 1.1.0 | Channel strategy, qualified leads, ads, measurement, unit economics, retention and experiments |
+| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 2.0.0 | Growth strategy, GTM, client acquisition beyond ads, paid media, organic/AI search, CRO, CRM lifecycle, MCP analytics, unit economics and decision reports |
 | [Brutal Content](skills/brutal-content/SKILL.md) | 1.1.0 | Creative direction, roast, scripts, dynamic motion/illustration, A-roll/B-roll, storyboards, copy, cognitive design and retention experiments |
 | [Brutal Code Review](skills/brutal-code-review/SKILL.md) | 1.1.0 | Diff/PR and architecture review, correctness, maintainability, AI code, performance and release risks |
 
@@ -52,7 +52,7 @@ The installer copies complete skill directories to Claude Code, Codex-compatible
 - Security: "Pakai brutal-security-audit. Review source dan konfigurasi project milik saya secara read-only; beri prioritas kontrol dan retest plan."
 - QA: "Pakai brutal-qa-audit. Buat scenario, test case, dan risk matrix untuk checkout; jalankan hanya di staging yang diizinkan dengan data sintetis."
 
-- Marketing: "Pakai brutal-marketing. Audit Google Ads dan CRM read-only; cocokkan qualified lead, closed-won, biaya dan conversion lag; rekomendasikan eksperimen non-ads."
+- Marketing: "Pakai brutal-marketing. Audit Google Ads dan CRM read-only; cocokkan qualified lead, closed-won, biaya dan conversion lag; buat rencana cari klien di luar ads, SEO/AI search, sales handoff, retention dan eksperimen 30 hari."
 - Content: "Pakai brutal-content. Roast script Reels CRM ini, buat ulang hook, storyboard, VO, caption dan CTA, plus hipotesis retensi."
 - Code Review: "Pakai brutal-code-review. Review diff checkout terhadap main; cari race, regression, error handling dan tes yang kurang; jangan ubah kode."
 
