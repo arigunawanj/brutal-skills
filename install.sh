@@ -8,13 +8,13 @@ while [ "$#" -gt 0 ]; do
   case "$1" in
     --project) MODE=project; shift ;;
     --skill) [ "$#" -ge 2 ] || { echo "Missing skill name" >&2; exit 2; }; SELECT=$2; shift 2 ;;
-    -h|--help) printf '%s\n' "Usage: sh install.sh [--project] [--skill brutal-research|brutal-product-audit|brutal-security-audit|brutal-qa-audit]"; exit 0 ;;
+    -h|--help) printf '%s\n' "Usage: sh install.sh [--project] [--skill brutal-research|brutal-product-audit|brutal-security-audit|brutal-qa-audit|brutal-marketing|brutal-content|brutal-code-review]"; exit 0 ;;
     *) echo "Unknown argument: $1" >&2; exit 2 ;;
   esac
 done
 case "$SELECT" in
-  all) NAMES="brutal-research brutal-product-audit brutal-security-audit brutal-qa-audit" ;;
-  brutal-research|brutal-product-audit|brutal-security-audit|brutal-qa-audit) NAMES=$SELECT ;;
+  all) NAMES="brutal-research brutal-product-audit brutal-security-audit brutal-qa-audit brutal-marketing brutal-content brutal-code-review" ;;
+  brutal-research|brutal-product-audit|brutal-security-audit|brutal-qa-audit|brutal-marketing|brutal-content|brutal-code-review) NAMES=$SELECT ;;
   *) echo "Unknown skill: $SELECT" >&2; exit 2 ;;
 esac
 SRC="$(cd "$(dirname "$0")" && pwd)/skills"

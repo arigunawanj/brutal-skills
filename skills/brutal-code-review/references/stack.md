@@ -1,0 +1,9 @@
+# Stack-aware lenses
+Apply only when evidenced by repository; verify current version from manifests/lockfiles and official docs before recommending APIs.
+- Next.js / React / TypeScript: server/client boundary, hydration, async state/race, loading/error/empty states, route-handler validation, server authorization, caching/revalidation semantics by version, serialization, bundle, accessibility of interactions, use strict type contracts; no blanket useMemo or client/server rules.
+- Laravel / PHP: policies and middleware, validation, mass assignment, Eloquent eager loading, DB transactions, queued jobs after commit where required, retry/idempotency, migrations, resource serialization, tenancy and config; verify framework/package capability.
+- Go / Rust / Node / Nest: cancellation/deadlines, context propagation, error handling, resource lifecycle, concurrency/race or ownership, DTO validation and middleware guards, async/backpressure, transaction consistency.
+- PostgreSQL / MySQL / Redis: query plan and realistic data, index/selectivity, unique constraints, lock duration, transactional isolation, cache TTL/invalidation, queue delivery semantics. Never assume cache is durable storage.
+- Expo/React Native / Tauri / Electron: permissions, lifecycle, offline sync, background task limitations, native bridge/IPC trust boundaries, secure local storage, deep-link validation, platform differences and update/release signing.
+- Docker / CI/CD: image provenance, secret injection, least privilege, deterministic builds, health/readiness, environment isolation, deploy recovery and reproducibility.
+- POS/ecommerce/CRM case lenses: stock reservation and double sale, decimal currency, payment callbacks and order reconciliation, role/tenant scoping, duplicate leads and lifecycle, audit trail. For migrations require backup/restore and compatibility plans, not live execution.

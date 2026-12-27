@@ -10,6 +10,9 @@ An independent collection of portable agent skills by Ari Gunawan Jatmiko. Indon
 | [Brutal Product Audit](skills/brutal-product-audit/SKILL.md) | 2.0.0 | Product strategy, domain logic, scope, business value, technology, launch readiness |
 | [Brutal Security Audit](skills/brutal-security-audit/SKILL.md) | 1.0.0 | Defensive AppSec, API/tenancy, infrastructure, supply chain, Agent/MCP security and remediation |
 | [Brutal QA Audit](skills/brutal-qa-audit/SKILL.md) | 1.0.0 | Risk-based testing, real execution, automation, domain cases, AI evals, regression and release gates |
+| [Brutal Marketing](skills/brutal-marketing/SKILL.md) | 1.0.0 | Channel strategy, qualified leads, ads, measurement, unit economics, retention and experiments |
+| [Brutal Content](skills/brutal-content/SKILL.md) | 1.0.0 | Creative direction, roast, scripts, storyboards, copy, cognitive design and content experiments |
+| [Brutal Code Review](skills/brutal-code-review/SKILL.md) | 1.0.0 | Diff/PR and architecture review, correctness, maintainability, AI code, performance and release risks |
 
 Design Roast remains a separate project: https://github.com/arigunawanj/design-roast — visual, UX, cognitive design, content, and motion.
 
@@ -36,6 +39,9 @@ Install one specific skill:
 ```sh
 sh install.sh --skill brutal-security-audit
 sh install.sh --skill brutal-qa-audit
+sh install.sh --skill brutal-marketing
+sh install.sh --skill brutal-content
+sh install.sh --skill brutal-code-review
 ```
 
 The installer copies complete skill directories to Claude Code, Codex-compatible agents, Gemini CLI, and Antigravity paths (global/project); backs up existing same-name directories rather than deleting them; does not execute an audit. For Cursor, Copilot and Windsurf, copy the selected skill directories into your project's supported instruction context and reference the SKILL.md explicitly. For ChatGPT Projects, attach each selected SKILL.md plus relevant references/templates, and request it by name. Agent versions and discovery paths vary; check current tool docs. No claim of tested compatibility with every agent.
@@ -46,7 +52,11 @@ The installer copies complete skill directories to Claude Code, Codex-compatible
 - Security: "Pakai brutal-security-audit. Review source dan konfigurasi project milik saya secara read-only; beri prioritas kontrol dan retest plan."
 - QA: "Pakai brutal-qa-audit. Buat scenario, test case, dan risk matrix untuk checkout; jalankan hanya di staging yang diizinkan dengan data sintetis."
 
-Recommended workflow: Research -> Product Audit -> Design Roast (separate) -> implementation -> Security + QA Audit -> fix/retest -> release decision. Skills can be used individually. No invented tests, metrics, market demand or security claims. No unauthorized testing or real side effects. Scoring is heuristic, not certification.
+- Marketing: "Pakai brutal-marketing. Audit Google Ads dan CRM read-only; cocokkan qualified lead, closed-won, biaya dan conversion lag; rekomendasikan eksperimen non-ads."
+- Content: "Pakai brutal-content. Roast script Reels CRM ini, buat ulang hook, storyboard, VO, caption dan CTA, plus hipotesis retensi."
+- Code Review: "Pakai brutal-code-review. Review diff checkout terhadap main; cari race, regression, error handling dan tes yang kurang; jangan ubah kode."
+
+Recommended product workflow: Research -> Product Audit -> Design Roast (separate) -> implementation -> Code Review -> Security + QA Audit -> fix/retest -> release decision. Growth workflow: Research -> Marketing -> Content -> Design Roast if visual review needed -> measure qualified outcomes -> iterate. Skills can be used individually. No invented tests, metrics, market demand or security claims. No unauthorized testing or real side effects. Scoring is heuristic, not certification.
 
 ## Migration
 
